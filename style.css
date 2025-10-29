@@ -1,0 +1,145 @@
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    background: #ff660d;
+    background: linear-gradient(90deg,rgba(255, 102, 13, 1) 0%, rgba(24, 105, 4, 1) 82%);
+}
+
+.container {
+    display: flex; 
+    gap: 30px;
+    padding: 30px;
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    flex-wrap: nowrap;
+}
+
+
+.calculator, .prime-checker {
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    flex-grow: 1; 
+}
+
+
+.calculator {
+    min-width: 300px; /* Garante o tamanho mínimo da calculadora */
+    background-color: #e9ecef;
+}
+
+
+
+#display {
+    width: 100%;
+    height: 60px;
+    background-color: #fff;
+    text-align: right;
+    font-size: 2em;
+    padding: 10px;
+    margin-bottom: 10px;
+    box-sizing: border-box;
+    border-radius: 5px;
+    cursor: default;
+    border: 1px solid #000;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-gap: 10px;
+}
+
+.buttons button {
+    padding: 20px 0;
+    font-size: 1.2em;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    background-color: #f8f9fa;
+    transition: background-color 0.2s;
+}
+
+.buttons button:hover {
+    background-color: #185da3;
+}
+
+.operator {
+    background-color: #007bff;
+    color: rgb(224, 45, 45);
+}
+
+.operator:hover {
+    background-color: #0056b3;
+}
+
+.double-width {
+    grid-column: span 2;
+}
+
+.double-height {
+    grid-row: span 2;
+    height: 100%; 
+}
+
+
+.prime-checker {
+    min-width: 250px; 
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    background-color: #fff3cd; 
+}
+
+#prime-input {
+    width: 90%;
+    padding: 10px;
+    font-size: 1em;
+    border: 1px solid #ced4da;
+    border-radius: 5px;
+    text-align: center;
+}
+
+.prime-checker button {
+    padding: 10px 20px;
+    font-size: 1em;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    background-color: #28a745; 
+    color: white;
+    transition: background-color 0.2s;
+}
+
+.prime-checker button:hover {
+    background-color: #1e7e34;
+}
+
+#prime-result {
+    margin-top: 10px;
+    font-weight: bold;
+    text-align: center;
+}
+
+
+
+   
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .calculator, .prime-checker {
+        width: 90%;
+        min-width: auto;
+    }
+    
+}

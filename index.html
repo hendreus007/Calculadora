@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora & Verificador de Primos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body tabindex="0">
+
+
+    <div class="container">
+        <div class="calculator">
+            <h2>Calculadora</h2>
+            <input type="text" id="display" readonly>
+            <div class="buttons">
+                <button onclick="clearDisplay()">C</button>
+                <button onclick="appendValue('/')" class="operator">/</button>
+                <button onclick="appendValue('*')" class="operator">*</button>
+                <button onclick="deleteLast()">DEL</button>
+
+                <button onclick="appendValue('7')" type="button">7</button>
+                <button onclick="appendValue('8')" type="button">8</button>
+                <button onclick="appendValue('9')" type="button">9</button>
+                <button onclick="appendValue('-')" class="operator">-</button>
+
+                <button onclick="appendValue('4')" type="button">4</button>
+                <button onclick="appendValue('5')" type="button">5</button>
+                <button onclick="appendValue('6')" type="button">6</button>
+                <button onclick="appendValue('+')" class="operator">+</button>
+
+                <button onclick="appendValue('1')" type="button">1</button>
+                <button onclick="appendValue('2')" type="button">2</button>
+                <button onclick="appendValue('3')" type="button">3</button>
+                <button onclick="calculateResult()" class="operator double-height">=</button>
+
+                <button onclick="appendValue('0')" class="double-width">0</button>
+                <button onclick="appendValue('.')">.</button>
+            </div>
+        </div>
+
+        <div class="prime-checker">
+            <h2>Verificador de Primos</h2>
+            <input type="number" id="prime-input" placeholder="Digite um número inteiro">
+            <button onclick="checkPrime()">Verificar</button>
+            <p id="prime-result">O resultado aparecerá aqui.</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    
+</body>
+</html>
